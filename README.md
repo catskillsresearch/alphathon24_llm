@@ -44,7 +44,7 @@ The submissions will be evaluated based on the
 * Risk metrics (Sharpe, Calmar)
 * Previsible
 * Use of QC
-* Better than baseline challenge models
+* Participants should demonstrate how their LLM-based model outperforms the most relevant benchmark, ideally one that uses the same inputs but without the LLM component. This comparison will highlight the added value of the LLM.
 * Checks to ensure model is not trained to out-of-sample period
 * Other checks for forward-looking bias
 
@@ -55,7 +55,13 @@ The submissions will be evaluated based on the
 
 ## Solution approach
 
-* Use Finbert to create sentiment signal
+* Use Finbert to create sentiment signal as an exogenous factor
 * Use Chronos T5 to predict next-day level and sentiment
+* Challenge model: lower bound individual Kalman filters with sentiment exogenous, upper bound multivariate Kalman sentiment in/out
 * Use next-day level and sentiment as insights for portfolio construction
 * For simplicity, just weight S&P 500 constituents
+
+Train against 30-day windows of returns and signals.
+Prediction generates multiple samples of one day forward.
+Ingest mean and standard deviation and some technical indicators such as RSI, momentum, moving average of the samples as insights for next day forecast.
+Maybe train a next-day-forecaster which works on those summary statistics to forecast next day price and sentiment.
