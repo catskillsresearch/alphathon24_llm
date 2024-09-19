@@ -52,3 +52,10 @@ The submissions will be evaluated based on the
 
 * [Loading and training Chronos-T5 model](https://www.quantconnect.com/docs/v2/writing-algorithms/machine-learning/hugging-face/popular-models/chronos-t5#03-Load-Pre-Trained-Model)
 * [Loading Finbert tutorial](https://www.quantconnect.com/docs/v2/writing-algorithms/machine-learning/hugging-face/popular-models/finbert#03-Load-Pre-Trained-Model)
+
+## Solution approach
+
+* Use Finbert to create sentiment signal
+* Use Chronos T5 to predict next-day level and sentiment
+* Use next-day level and sentiment as insights for portfolio construction
+* For simplicity, just weight S&P 500 constituents
