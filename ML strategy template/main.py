@@ -20,8 +20,9 @@ class TransdimensionalUncoupledComputer(QCAlgorithm):
     '''note: This algorithm will required running on GPU node'''
     def initialize(self):
         self.set_start_date(2023, 3, 1)  # Set Start Date
-        self.set_end_date(2024, 3, 1) 
-        self.set_cash(100000) 
+        self.set_end_date(2023, 4, 1) # Quick demo
+        billion = 1_000_000_000
+        self.set_cash(billion) 
         
         self.set_brokerage_model(BrokerageName.INTERACTIVE_BROKERS_BROKERAGE, AccountType.MARGIN)
         
