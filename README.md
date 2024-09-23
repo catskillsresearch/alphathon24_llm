@@ -3,14 +3,19 @@
 ## Goal
 
 * Use LLMs
-* Use alternative data (sentiment)
+* [Optional] Can use alternative data (sentiment)
 * Forecast future returns and use this as an insight
 * Outperform S&P 500
-* Long only
 * Any rebalancing frequency
-* Report turnover and realistic net performance.
+* Report turnover and realistic net performance
 
-The submissions will be evaluated based on the 
+## Strategy constraints
+
+* Long only
+
+## Notional
+
+$1B
 
 ## Sample period and training data
 
