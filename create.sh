@@ -14,4 +14,13 @@ pip install typer typer_config
 pip install gluonts[torch]
 pip install yfinance 
 
+pip install sphinx
+pip install sphinx-themes
+pip install sphinxcontrib-bibtex
+pip install graphviz
+pip install plantuml
+pip install docutils
+pip install pygments
+
+
     

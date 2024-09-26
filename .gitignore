@@ -2,3 +2,5 @@ llms
 llms
 chronos_scripts
 lean.json
+.ipynb_checkpoints
+build
