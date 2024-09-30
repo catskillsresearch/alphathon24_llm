@@ -12,7 +12,6 @@ class SentimentAnalyzer(StrEnum):
 
 class TimeSeriesForecaster(StrEnum):
     CHRONOST5 = "Chronos-T5"
-    KALMANFILTER = "Kalman Filter"
 
 class Observable(StrEnum):
     PRICE = "Price"
@@ -29,4 +28,3 @@ class IndicatorsBool(StrEnum):
 class Trader(StrEnum):
     OPENAI = "OpenAI based on forecast, sentiment and indicators"
     RULES = "Simple rules trader based on forecast and sentiment"
-    NN = "Neural net trader based on forecast, sentiment and indicators"
