@@ -6,11 +6,8 @@ from enum import StrEnum
 
 class NewsFeed(StrEnum):
     TIINGO = "Tiingo"
-    BENZINGA = "Benzinga"
-    ASKNEWS = "AskNews"
 
 class SentimentAnalyzer(StrEnum):
-    OPENAI = "OpenAI"
     FINBERT = "FinBert"
 
 class TimeSeriesForecaster(StrEnum):
@@ -19,12 +16,15 @@ class TimeSeriesForecaster(StrEnum):
 
 class Observable(StrEnum):
     PRICE = "Price"
-    LOGRETURN = "Log Return"
 
 class Indicators(StrEnum):
     EMA = "Exponential Moving Average"
     MOMENTUMPCT = "Momentum Percent"
     RSI = "Relative Strength Index"
+
+class IndicatorsBool(StrEnum):
+    NONE = "No indicators"
+    SOME = "Add indicators"
 
 class Trader(StrEnum):
     OPENAI = "OpenAI based on forecast, sentiment and indicators"

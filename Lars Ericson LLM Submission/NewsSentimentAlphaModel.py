@@ -5,9 +5,11 @@ from NewsData import NewsData
         
 class NewsSentimentAlphaModel(AlphaModel):
     
-    def __init__(self): 
+    def __init__(self, qb, cutoff = 5, span = 100):
         self.news_data = {}
-
+        self.cutoff = cutoff
+        self.span = span
+        self.qb = qb
         self.word_scores = {
             "bad": -0.5, "good": 0.5, "negative": -0.5, 
             "great": 0.5, "growth": 0.5, "fail": -0.5, 
@@ -41,7 +43,8 @@ class NewsSentimentAlphaModel(AlphaModel):
             #3. Sum the rolling window scores, save to sentiment
             # If sentiment aggregate score for the time period is greater than 5, emit an up insight
             sentiment = sum(self.news_data[symbol].window)
-            if sentiment > 5:
+            self.qb.debug(f"sentiment {sentiment} cutoff {self.cutoff}")
+            if sentiment > self.cutoff:
                 insights.append(Insight.price(symbol, timedelta(1), InsightDirection.UP, None, None))
            
         return insights
@@ -51,7 +54,7 @@ class NewsSentimentAlphaModel(AlphaModel):
         for security in changes.added_securities:
             symbol = security.symbol
             news_asset = algorithm.add_data(TiingoNews, symbol)
-            self.news_data[symbol] = NewsData(news_asset.symbol)
+            self.news_data[symbol] = NewsData(news_asset.symbol, self.span)
 
         for security in changes.removed_securities:
             news_data = self.news_data.pop(security.symbol, None)

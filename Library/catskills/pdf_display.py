@@ -37,6 +37,8 @@ def pdf_display(A, xlabel, filename = "plot.png", figsize=(10,6), title=None):
     ax.set_ylabel('Density')
     ax.legend()
 
+    plt.hist(A, density=True, bins=20, color='lightblue');
+
     # Show plot
     plt.savefig(filename, dpi=300, bbox_inches='tight')
 
