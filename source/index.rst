@@ -3,8 +3,8 @@
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-Using Large Language Models in Investment
-=========================================
+Daily trading SPY with AI
+=========================
 
 .. only:: html
 
@@ -26,13 +26,11 @@ Using Large Language Models in Investment
       September 30, 2024<
       \end{center}
 
-
-Add your content using ``reStructuredText`` syntax. See the
-`reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
-documentation for details.
-
-
 .. toctree::
    :maxdepth: 2
+   :numbered:
    :caption: Contents:
 
+   exec_summary
+   conclusions
+   code
