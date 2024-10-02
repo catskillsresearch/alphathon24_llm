@@ -3,8 +3,8 @@
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-Daily trading SPY with AI
-=========================
+Daily trading SPY with LLMs
+===========================
 
 .. only:: html
 
@@ -13,8 +13,24 @@ Daily trading SPY with AI
       <div style="text-align: center;">
       <strong>Lars Ericson<strong></br>
       <em>Alphathon 24</em></br>
-      September 30, 2024
+      October 2, 2024 </br>
+      FINAL VERSION </br>
+      <em>email:</em> erxnmedia@hotmail.com</br>
+      </em>Challenge:</em> Use of LLMs in investing
       </div>
+
+.. only:: latex
+
+   .. raw:: latex
+
+      \begin{center}
+      \textbf{Lars Ericson} \\
+      \textit{Alphathon 24} \\
+      October 2, 2024 \\
+      FINAL VERSION \\
+      email: erxnmedia@hotmail.com \\
+      Challenge: Use of LLMs in investing
+      \end{center}
 
 .. only:: latex
 
@@ -31,6 +47,16 @@ Daily trading SPY with AI
    :numbered:
    :caption: Contents:
 
-   exec_summary
+   summary
+   data_analysis
+   methodology
+   relevance
+   soundness
+   findings
+   strategy
+   risk_management
+   transaction_costs
+   performance
+   implementation
    conclusions
    code
