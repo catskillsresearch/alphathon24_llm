@@ -23,7 +23,7 @@ The in sample period was 01JAN18 to 31DEC18.  Statistics as follows:
 
 The following display shows the P&L of the algo:
 
-.. image:: outofsample.png
+.. image:: insample.png
   :width: 700
 
 Out-of-sample performance

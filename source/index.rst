@@ -50,13 +50,6 @@ Daily trading SPY with LLMs
    summary
    data_analysis
    methodology
-   relevance
-   soundness
-   findings
-   strategy
-   risk_management
-   transaction_costs
    performance
-   implementation
    conclusions
    code

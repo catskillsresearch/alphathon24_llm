@@ -11,4 +11,3 @@ market orders immediately and completely. The fee structure for
 different asset classes is predefined, and trades settle immediately
 with a margin account.
 
-Transaction costs without stop loss were around 3% to 4%.  With stop loss they were 16% to 17%.
