@@ -1,4 +1,4 @@
-# region imports
+o# region imports
 from AlgorithmImports import *
 import math
 # endregion
@@ -41,7 +41,7 @@ class IsaacMagic(QCAlgorithm):
             x.FinancialStatements.IncomeStatement.OperatingIncome.TwelveMonths > 0]
         s3 = sorted(s2, key=lambda x: x.MarketCap)
         s5 = [x for x in s3 if debttoequity(x) < 0.2]
-        s6 = [x.Symbol for x in s5 \
+        s6 = [x.Symbol for x in s5 \u
                    if math.isfinite(x.valuation_ratios.DivYield5Year) and \
                   x.valuation_ratios.DivYield5Year > 0]
         bar = ' '.join([x.value for x in s6][0:20])
